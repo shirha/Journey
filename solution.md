@@ -59,5 +59,4 @@ No | SN^ | Move | To | Autopaly to home
 ^Standard Notation
 
 
-[« Create an Entry Key](entry.md)
 [« It All Depends on the Star Routine](star.md)
